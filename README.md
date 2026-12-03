@@ -6,6 +6,15 @@
 
 ### Sales Performance Dashboard
 
+## 🎬 Project Demonstration Video
+
+Click below to watch the complete project demonstration.
+
+▶️ [Watch Project Video] https://drive.google.com/file/d/1GBPOxZ1ehZtw0NAVctZG3gsXyWxB32r5/view?usp=drive_link
+
+
+
+
 **Power BI Practical 01 | Data Analysis & Visualization**
 
 
